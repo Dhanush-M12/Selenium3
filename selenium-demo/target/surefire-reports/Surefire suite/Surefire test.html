@@ -1,0 +1,260 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>36/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jun 08 13:55:33 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>64 seconds (64374 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.testing.LoginPageTest.invalidpassword()'><b>invalidpassword</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.feecal()'><b>feecal</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.rating()'><b>rating</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.name()'><b>name</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.Title()'><b>Title</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.Withoutcourse()'><b>Withoutcourse</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.Title()'><b>Title</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.Discountgreater()'><b>Discountgreater</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.enteremail()'><b>enteremail</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.Title()'><b>Title</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.userplaceholder()'><b>userplaceholder</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.succesfull()'><b>succesfull</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.emailplaceholder()'><b>emailplaceholder</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.invalidusername()'><b>invalidusername</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.nameplaceholder()'><b>nameplaceholder</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.enterusername()'><b>enterusername</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.mobileplaceholder()'><b>mobileplaceholder</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.selectcourse()'><b>selectcourse</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.entername()'><b>entername</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.mode()'><b>mode</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.enterdiscount()'><b>enterdiscount</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.dicsountplaceholder()'><b>dicsountplaceholder</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.DiscountNegative()'><b>DiscountNegative</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.confirm()'><b>confirm</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.studentplaceholder()'><b>studentplaceholder</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.invaliddiscount()'><b>invaliddiscount</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.invalidemail()'><b>invalidemail</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.commentslength()'><b>commentslength</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.enterPassword1()'><b>enterPassword1</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.Sucess()'><b>Sucess</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.Title()'><b>Title</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.LoginPageTest.passplaceholder()'><b>passplaceholder</b><br>Test class: com.testing.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.LoginPageTest@212bf671</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.invalidmobile()'><b>invalidmobile</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.FeedbackPageTest.commentsplaceholder()'><b>commentsplaceholder</b><br>Test class: com.testing.FeedbackPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeedbackPageTest@2ed0fbae</td></tr>
+<tr>
+<td title='com.testing.CourseEnquiryPageTest.learningmode()'><b>learningmode</b><br>Test class: com.testing.CourseEnquiryPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.CourseEnquiryPageTest@2357d90a</td></tr>
+<tr>
+<td title='com.testing.FeeCalculatorPageTest.feecal1()'><b>feecal1</b><br>Test class: com.testing.FeeCalculatorPageTest</td>
+<td></td>
+<td>0</td>
+<td>com.testing.FeeCalculatorPageTest@25a65b77</td></tr>
+</table><p>
+</body>
+</html>
